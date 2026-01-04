@@ -1,0 +1,18 @@
+=== 1. KERNEL & OS ===
+Linux 6.14.0-37-generic
+Description:	Ubuntu 24.04.3 LTS
+
+=== 2. HARDWARE PROOF (Krackan/Strix) ===
+model name	: AMD Ryzen AI 7 350 w/ Radeon 860M
+04:00.1 Signal processing controller [1180]: Advanced Micro Devices, Inc. [AMD] Device [1022:17f0] (rev 20)
+
+=== 3. DRIVER LOADED ===
+amdxdna               139264  0
+gpu_sched              61440  2 amdxdna,amdgpu
+
+=== 4. MEMORY TEST (HOST-ONLY) ===
+[1] Opening Device...
+[2] Allocating 1KB Buffer (Host Only)...
+[3] Writing to Buffer...
+[4] Syncing Buffer...
+SUCCESS: Memory allocation and write confirmed!

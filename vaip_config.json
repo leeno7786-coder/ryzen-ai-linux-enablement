@@ -1,0 +1,5 @@
+{
+    "cache_dir": "./cache",
+    "cache_key": "resnet_cache",
+    "target": "amd_npu_strix" 
+}
